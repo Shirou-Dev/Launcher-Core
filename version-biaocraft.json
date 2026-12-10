@@ -1,6 +1,6 @@
 {
-  "version": "2.2.1",
-  "title": "อัปเดต Biaocraft เวอร์ชัน 2.2.1",
+  "version": "2.2.2",
+  "title": "อัปเดต Biaocraft เวอร์ชัน 2.2.2",
   "changelog": "• คืนหน้าโหลด Forge บน Windows/macOS (แก้ปัญหาเฉพาะ Linux) • Linux ย้ายข้อมูลเกมไป ~/.local/share และ cache ไป ~/.cache อัตโนมัติ • แก้บั๊ก config หายในเครื่องที่ยังไม่มีโฟลเดอร์ ~/.config • ปรับปรุงความเสถียร",
   "download_url": "https://github.com/Shirou-Dev/Launcher-Core/releases/latest/download/BiaocraftLauncher-win-x64.exe",
   "download_urls": {
@@ -10,11 +10,11 @@
     "osx-x64": "https://github.com/Shirou-Dev/Launcher-Core/releases/latest/download/BiaocraftLauncher-osx-x64"
   },
   "mandatory": true,
-  "sha256": "03c71907c07a8137b071ec4a04f720b493d674b7a2ab96a5b2b7b3b59717d5e9",
+  "sha256": "3310c810439fe193a78d3f06b3213edee43be738194d40b35d384ce12f26a46e",
   "sha256s": {
-    "win-x64": "03c71907c07a8137b071ec4a04f720b493d674b7a2ab96a5b2b7b3b59717d5e9",
-    "linux-x64": "c886cdad30eb70df4db80ae63f6c814aa13cb0d8414f68a74f731081585bc5a7",
-    "osx-arm64": "840b74092c1211071d0b30c7b11387dc19466eacabb0d716e5a9a39852c18335",
-    "osx-x64": "ff4571f206981222b9709df6616b95109d27c495a09e86b73b2488a94b689e49"
+    "win-x64": "3310c810439fe193a78d3f06b3213edee43be738194d40b35d384ce12f26a46e",
+    "linux-x64": "9e0f7c501b052f51a9b066c0495d7158d7659deba9bf1aca1e37fa63c1e4fb2e",
+    "osx-arm64": "ceca54c873b9d4a051358c8ec2c7422380ffab26a97f29016c5905e5add88572",
+    "osx-x64": "bf570e4d42abc61655b54fe238f40e08129f01f73ca95a07d9fd2afcac4880af"
   }
 }

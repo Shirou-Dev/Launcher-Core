@@ -1,6 +1,6 @@
 {
-  "version": "2.2.1",
-  "title": "อัปเดต Operation เวอร์ชัน 2.2.1",
+  "version": "2.2.2",
+  "title": "อัปเดต Operation เวอร์ชัน 2.2.2",
   "changelog": "• คืนหน้าโหลด Forge บน Windows/macOS (แก้ปัญหาเฉพาะ Linux) • Linux ย้ายข้อมูลเกมไป ~/.local/share และ cache ไป ~/.cache อัตโนมัติ • แก้บั๊ก config หายในเครื่องที่ยังไม่มีโฟลเดอร์ ~/.config • ปรับปรุงความเสถียร",
   "download_url": "https://github.com/Shirou-Dev/Launcher-Core/releases/latest/download/OperationLauncher-win-x64.exe",
   "download_urls": {
@@ -10,11 +10,11 @@
     "osx-x64": "https://github.com/Shirou-Dev/Launcher-Core/releases/latest/download/OperationLauncher-osx-x64"
   },
   "mandatory": true,
-  "sha256": "e0c41be864b5a0eb7a8885a912fc1641e7166713ba4dab73ed9e3373288515cf",
+  "sha256": "d16c19fb2a7ffc67a59966f87bb38889a2c0c6e92bb37a6fa8e9876f3a352846",
   "sha256s": {
-    "win-x64": "e0c41be864b5a0eb7a8885a912fc1641e7166713ba4dab73ed9e3373288515cf",
-    "linux-x64": "4bf38969753877b6559104c0b3f3234b88695ca8e59b8b27fd07aff7221d7503",
-    "osx-arm64": "ad7b8f6445d011d573a911c712b60ef25fff5d387c344bb02d6558b969fbc4b7",
-    "osx-x64": "2fde9955984cb278ad92af9b677318a5d6d52e51cb39ba1298d7f05c735b6889"
+    "win-x64": "d16c19fb2a7ffc67a59966f87bb38889a2c0c6e92bb37a6fa8e9876f3a352846",
+    "linux-x64": "0784ee5d4f460c141c163cb36d5c69ab05600f614d37e313f47c67d13883e3e7",
+    "osx-arm64": "881766cb5f55defd9a19cc7e8a35fbfa30be87df9794c5d49f5b495992b3a9b4",
+    "osx-x64": "b79729671f237a259179bf09797bbcbedbf89674a94203c6442426635ba82a08"
   }
 }

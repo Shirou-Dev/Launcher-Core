@@ -1,6 +1,6 @@
 {
-  "version": "2.2.1",
-  "title": "อัปเดต Parallel เวอร์ชัน 2.2.1",
+  "version": "2.2.2",
+  "title": "อัปเดต Parallel เวอร์ชัน 2.2.2",
   "changelog": "• คืนหน้าโหลด Forge บน Windows/macOS (แก้ปัญหาเฉพาะ Linux) • Linux ย้ายข้อมูลเกมไป ~/.local/share และ cache ไป ~/.cache อัตโนมัติ • แก้บั๊ก config หายในเครื่องที่ยังไม่มีโฟลเดอร์ ~/.config • ปรับปรุงความเสถียร",
   "download_url": "https://github.com/Shirou-Dev/Launcher-Core/releases/latest/download/ParallelLauncher-win-x64.exe",
   "download_urls": {
@@ -10,11 +10,11 @@
     "osx-x64": "https://github.com/Shirou-Dev/Launcher-Core/releases/latest/download/ParallelLauncher-osx-x64"
   },
   "mandatory": true,
-  "sha256": "535e58671aed374625a92b5a15b2d58ec839dc15290ea728fe02923b3b87abd9",
+  "sha256": "17727c7a5165e39bdeabe97178037f2b1f4fed2f1f027545ce2742158ec85324",
   "sha256s": {
-    "win-x64": "535e58671aed374625a92b5a15b2d58ec839dc15290ea728fe02923b3b87abd9",
-    "linux-x64": "9f59717a74d3437bfeb94e68378ae58a0a20b9cee90e91774fb5808f889ba9a6",
-    "osx-arm64": "a6e351a1c6b0292b734da1b25a5c5a29186d92d032890b75046da0b8012696d8",
-    "osx-x64": "a6d60ca5d82686de212825b0635e2771d557b496063c997486b3a99b0587f27d"
+    "win-x64": "17727c7a5165e39bdeabe97178037f2b1f4fed2f1f027545ce2742158ec85324",
+    "linux-x64": "aa55e42ee793cc2d23d97b6651fbe724b0b8218fc8434741d018c796661e400b",
+    "osx-arm64": "2c397b86aae4406fac2f0386afb076f50cffa1653107d0eb19fabadb40a03acd",
+    "osx-x64": "cd31b33cf4fb71b73ce268ea9f7451e202d4f3db1d4fff01db59eb35299c6207"
   }
 }
